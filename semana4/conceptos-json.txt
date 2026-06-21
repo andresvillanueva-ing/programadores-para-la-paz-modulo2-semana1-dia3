@@ -1,47 +1,56 @@
 Conceptos básicos de JSON – Módulo 2 Semana 1 Día 3
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Andres Villanueva
+Fecha: 21/06/2026
+Nombre de la rama: andres_villanueva
 
 Responde con tus propias palabras.
 
 1. ¿Qué es JSON?
 
-Respuesta:
+Respuesta: Es un formato de texto que permite almacenar y organizar 
+información de manera estructurada para que pueda ser utilizada por diferentes aplicaciones.
 
 2. ¿Para qué sirve un archivo .json?
 
-Respuesta:
+Respuesta: Sirve para guardar datos organizados que pueden ser leídos y utilizados 
+por programas, aplicaciones o servidores.
 
 3. ¿Qué tipo de información comunitaria puede organizarse en JSON?
 
-Respuesta:
+Respuesta: Se pueden organizar propuestas ciudadanas, avisos, usuarios, eventos, 
+encuestas o información de una comunidad.
 
 4. ¿Qué es una clave dentro de JSON?
 
-Respuesta:
+Respuesta: Es el nombre que identifica un dato dentro de un objeto JSON
 
 5. ¿Qué es un valor dentro de JSON?
 
-Respuesta:
+Respuesta: Es la información asociada a una clave
 
 6. ¿Qué diferencia hay entre texto simple y datos organizados en JSON?
 
-Respuesta:
+Respuesta: El texto simple es información sin una estructura definida, 
+mientras que JSON organiza los datos mediante claves y valores para que 
+sean más fáciles de leer y procesar
 
 7. ¿Qué hace JSON.parse?
 
-Respuesta:
+Respuesta: Convierte un texto en formato JSON en un objeto que JavaScript puede utilizar y manipular.
 
 8. ¿Qué hace fs.readFileSync en esta práctica?
 
-Respuesta:
+Respuesta: ee un archivo del sistema, como un archivo .json, y obtiene 
+su contenido para usarlo en el programa.
 
 9. ¿Qué hace respuesta.json() en el cliente?
 
-Respuesta:
+Respuesta: Convierte la respuesta recibida del servidor en un objeto 
+JSON que puede ser utilizado en la página web.
 
 10. ¿Cómo ayuda JSON a organizar una plataforma comunitaria?
 
-Respuesta:
+Respuesta: Ayuda a guardar y organizar información como propuestas, avisos y 
+datos de usuarios de forma clara, facilitando la consulta, actualización y 
+comunicación dentro de la plataforma.
